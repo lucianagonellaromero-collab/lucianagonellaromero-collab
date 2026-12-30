@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there, I'm Luciana Gonella 👋
+Product Marketing Specialist in B2B SaaS, based in Buenos Aires.
+Background in sales and consulting, now building with AI.
 
-<!--
-**lucianagonellaromero-collab/lucianagonellaromero-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+- Claude skills for product marketing: market research, competitive positioning benchmarks, pricing
+- Small AI bots and automations for marketing workflows
+## What you'll find here
+Open, reusable tools and frameworks for PMMs who want to work with AI.
+## About me
+Outside work, I'm into design and illustration.
+## 📫 How to reach me
+LinkedIn: https://www.linkedin.com/in/lucianagonellaromero/
